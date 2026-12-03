@@ -5717,6 +5717,292 @@
    "summary_pt": "Descarta a carta do fundo do próprio deck para ativar a habilidade; sem efeito tático.",
    "model": "claude-opus-5-5",
    "at": "2026-11-07"
+  },
+  "7orr0o": {
+   "card": "Ariados",
+   "block": "Tormenting Poison",
+   "sentence": "During Pokémon Checkup, place 4 damage counters on that Pokémon instead of 1.",
+   "effects": [
+    {
+     "kind": "PLACE_COUNTERS",
+     "cond": [],
+     "amount": 40,
+     "scope": "active"
+    }
+   ],
+   "rejected": [],
+   "summary_pt": "Enquanto envenenado, o Ativo do oponente recebe 4 contadores (40 de dano) a cada Checkup em vez de 1.",
+   "model": "claude-opus-5-5",
+   "at": "2026-12-03"
+  },
+  "1k84y3k": {
+   "card": "Enamorus",
+   "block": "Incarnate Solidarity",
+   "sentence": "If you have Tornadus, Thundurus, Landorus, and Enamorus in play, ignore all Colorless Energy in the costs of attacks used by this Pokémon.",
+   "effects": [
+    {
+     "kind": "NONE",
+     "cond": [
+      "if"
+     ]
+    }
+   ],
+   "rejected": [],
+   "summary_pt": "Reduz o custo dos ataques ao ignorar Energia Incolor com os quatro Forças da Natureza em jogo; não tem efeito tático no matchup.",
+   "model": "claude-opus-5-5",
+   "at": "2026-12-03"
+  },
+  "ni11fy": {
+   "card": "Sableye",
+   "block": "Lure Out",
+   "sentence": "You may choose any number of Basic Pokémon you find there and put those Pokémon onto their Bench.",
+   "effects": [
+    {
+     "kind": "NONE",
+     "cond": []
+    }
+   ],
+   "rejected": [],
+   "summary_pt": "Coloca Pokémon Básicos do deck do oponente no Banco dele; não se encaixa em nenhum efeito tático.",
+   "model": "claude-opus-5-5",
+   "at": "2026-12-03"
+  },
+  "xepews": {
+   "card": "Sableye",
+   "block": "Lure Out",
+   "sentence": "Your opponent shuffles the other cards back into their deck.",
+   "effects": [
+    {
+     "kind": "NONE",
+     "cond": []
+    }
+   ],
+   "rejected": [],
+   "summary_pt": "O oponente embaralha as cartas restantes no deck; não tem efeito tático.",
+   "model": "claude-opus-5-5",
+   "at": "2026-12-03"
+  },
+  "klnjbs": {
+   "card": "Landorus",
+   "block": "Incarnate Solidarity",
+   "sentence": "If you have Tornadus, Thundurus, Landorus, and Enamorus in play, ignore all Colorless Energy in the costs of attacks used by this Pokémon.",
+   "effects": [
+    {
+     "kind": "NONE",
+     "cond": [
+      "if"
+     ]
+    }
+   ],
+   "rejected": [],
+   "summary_pt": "Reduz o custo dos ataques com os quatro Forças da Natureza em jogo; não tem efeito tático no matchup.",
+   "model": "claude-opus-5-5",
+   "at": "2026-12-03"
+  },
+  "71utlk": {
+   "card": "Tornadus",
+   "block": "Incarnate Solidarity",
+   "sentence": "If you have Tornadus, Thundurus, Landorus, and Enamorus in play, ignore all Colorless Energy in the costs of attacks used by this Pokémon.",
+   "effects": [
+    {
+     "kind": "NONE",
+     "cond": [
+      "if"
+     ]
+    }
+   ],
+   "rejected": [],
+   "summary_pt": "Reduz o custo dos ataques com os quatro Forças da Natureza em jogo; não tem efeito tático no matchup.",
+   "model": "claude-opus-5-5",
+   "at": "2026-12-03"
+  },
+  "1r4mz6o": {
+   "card": "Kecleon",
+   "block": "Colorful Whip",
+   "sentence": "Reveal any number of Pokémon from your hand, and this attack does 30 damage for each different type of Pokémon you revealed in this way.",
+   "effects": [],
+   "rejected": [
+    {
+     "kind": "EXTRA_DMG",
+     "why": "o texto não fala de dano extra"
+    }
+   ],
+   "summary_pt": "Causa 30 de dano para cada tipo diferente de Pokémon revelado da mão.",
+   "model": "claude-opus-5-5",
+   "at": "2026-12-03"
+  },
+  "11cy4xk": {
+   "card": "Thundurus",
+   "block": "Incarnate Solidarity",
+   "sentence": "If you have Tornadus, Thundurus, Landorus, and Enamorus in play, ignore all Colorless Energy in the costs of attacks used by this Pokémon.",
+   "effects": [
+    {
+     "kind": "NONE",
+     "cond": [
+      "if"
+     ]
+    }
+   ],
+   "rejected": [],
+   "summary_pt": "Reduz o custo dos ataques com os quatro Forças da Natureza em jogo; não tem efeito tático no matchup.",
+   "model": "claude-opus-5-5",
+   "at": "2026-12-03"
+  },
+  "10emugg": {
+   "card": "Delibird",
+   "block": "Energizing Present",
+   "sentence": "Look at the top 6 cards of your deck, reveal an Energy card you find there, and put it into your hand.",
+   "effects": [
+    {
+     "kind": "NONE",
+     "cond": []
+    }
+   ],
+   "rejected": [],
+   "summary_pt": "Busca uma Energia no topo do deck para a mão; é só aceleração de recursos, sem efeito tático.",
+   "model": "claude-opus-5-5",
+   "at": "2026-12-03"
+  },
+  "1asj29q": {
+   "card": "Delibird",
+   "block": "Energizing Present",
+   "sentence": "Shuffle the other cards and put them on the bottom of your deck.",
+   "effects": [
+    {
+     "kind": "NONE",
+     "cond": []
+    }
+   ],
+   "rejected": [],
+   "summary_pt": "Coloca as cartas restantes no fundo do deck; não tem efeito tático.",
+   "model": "claude-opus-5-5",
+   "at": "2026-12-03"
+  },
+  "1v3ug50": {
+   "card": "Giratina",
+   "block": "Chaos Crawler",
+   "sentence": "If 1 of your Pokémon used Chaos Crawler during your last turn, this attack can't be used.",
+   "effects": [],
+   "rejected": [
+    {
+     "kind": "DRAWBACK",
+     "why": "o texto não fala de desvantagem do próprio ataque"
+    }
+   ],
+   "summary_pt": "Chaos Crawler não pode ser usado em turnos seguidos.",
+   "model": "claude-opus-5-5",
+   "at": "2026-12-03"
+  },
+  "17rqjxp": {
+   "card": "Mega Golurk ex",
+   "block": "Restricted Activation",
+   "sentence": "This Pokémon can't use attacks unless you have 10 or more cards in your hand.",
+   "effects": [
+    {
+     "kind": "DRAWBACK",
+     "cond": []
+    }
+   ],
+   "rejected": [],
+   "summary_pt": "Este Pokémon só ataca se você tiver 10 ou mais cartas na mão.",
+   "model": "claude-opus-5-5",
+   "at": "2026-12-03"
+  },
+  "1hcaih8": {
+   "card": "Groudon",
+   "block": "Brutal Lands",
+   "sentence": "If a Stadium that has \"Legendary\" in its name is in play, this attack does 170 more damage.",
+   "effects": [
+    {
+     "kind": "EXTRA_DMG",
+     "cond": [
+      "if"
+     ],
+     "amount": 170,
+     "scope": "active"
+    }
+   ],
+   "rejected": [],
+   "summary_pt": "Causa 170 de dano a mais se houver um Estádio \"Legendary\" em jogo.",
+   "model": "claude-opus-5-5",
+   "at": "2026-12-03"
+  },
+  "13j6iui": {
+   "card": "Kommo-o",
+   "block": "Beat Scales",
+   "sentence": "Look at the top 6 cards of your deck and attach any number of Basic Energy cards you find there to your Dragon Pokémon in any way you like.",
+   "effects": [
+    {
+     "kind": "NONE",
+     "cond": []
+    }
+   ],
+   "rejected": [],
+   "summary_pt": "Liga Energias Básicas do topo do deck aos seus Pokémon Dragão; é aceleração de energia, sem efeito tático.",
+   "model": "claude-opus-5-5",
+   "at": "2026-12-03"
+  },
+  "7q4o1u": {
+   "card": "Mega Rayquaza ex",
+   "block": "Ruler's Roar",
+   "sentence": "Once during your turn, when you play this Pokémon from your hand onto your Bench, you may use this Ability.",
+   "effects": [
+    {
+     "kind": "NONE",
+     "cond": []
+    }
+   ],
+   "rejected": [],
+   "summary_pt": "Define quando a habilidade pode ser ativada; não tem efeito tático.",
+   "model": "claude-opus-5-5",
+   "at": "2026-12-03"
+  },
+  "1l6u7bz": {
+   "card": "Mega Rayquaza ex",
+   "block": "Ruler's Roar",
+   "sentence": "Shuffle the other cards and put them on the bottom of your deck.",
+   "effects": [
+    {
+     "kind": "NONE",
+     "cond": []
+    }
+   ],
+   "rejected": [],
+   "summary_pt": "Coloca as cartas restantes no fundo do deck; não tem efeito tático.",
+   "model": "claude-opus-5-5",
+   "at": "2026-12-03"
+  },
+  "cbxtx8": {
+   "card": "Talonflame ex",
+   "block": "Excited Dive",
+   "sentence": "Once during your turn, if this Pokémon is in your hand, and if you have any Colorless Mega Evolution Pokémon ex in play, you may use this Ability.",
+   "effects": [
+    {
+     "kind": "NONE",
+     "cond": [
+      "if"
+     ]
+    }
+   ],
+   "rejected": [],
+   "summary_pt": "Define quando a habilidade pode ser ativada; não tem efeito tático.",
+   "model": "claude-opus-5-5",
+   "at": "2026-12-03"
+  },
+  "gg498a": {
+   "card": "Talonflame ex",
+   "block": "Excited Dive",
+   "sentence": "Put this Pokémon onto your Bench.",
+   "effects": [
+    {
+     "kind": "NONE",
+     "cond": []
+    }
+   ],
+   "rejected": [],
+   "summary_pt": "Coloca este Pokémon da mão direto no Banco; é só montagem de jogo, sem efeito tático.",
+   "model": "claude-opus-5-5",
+   "at": "2026-12-03"
   }
  }
 }
